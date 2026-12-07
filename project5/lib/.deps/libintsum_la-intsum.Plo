@@ -1,0 +1,2 @@
+libintsum_la-intsum.lo: intsum.c /usr/include/stdc-predef.h
+/usr/include/stdc-predef.h:

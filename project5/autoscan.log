@@ -1,0 +1,19 @@
+autoscan: warning: missing AC_PROG_CPP wanted by: 
+	ltmain.sh:3623
+autoscan: warning: missing AC_PROG_CXX wanted by: 
+	ltmain.sh:2426
+	ltmain.sh:2902
+	ltmain.sh:2905
+	ltmain.sh:2910
+	ltmain.sh:2910
+	ltmain.sh:2920
+	ltmain.sh:2924
+	ltmain.sh:2927
+	ltmain.sh:2927
+	ltmain.sh:4007
+	ltmain.sh:8918
+	ltmain.sh:8930
+	ltmain.sh:8932
+	ltmain.sh:9170
+autoscan: warning: missing AC_PROG_RANLIB wanted by: 
+	ltmain.sh:4020
