@@ -3,7 +3,7 @@
 echo $'==============test (" "、\' \'、` `) start==========='
 
 echo "today is  date"
-echo $'today is \t 10月1号'	#$'xxx'作用是转义
+echo $'today is \t 10月1号'	#   $'xxx'作用是转义
 echo "today is  'date'" 
 echo "today is `pwd`"
 echo 'today is `date`'
@@ -96,8 +96,7 @@ a=3.14
 b=2.0
 
 #比较
-if [ $(echo "$a > $b" | bc) -eq 1 ]
-then
+if (( $(echo "$a > $b" | bc) == 1 ));then
 	echo "$a > $b"
 else
 	echo "$a <= $b"
@@ -148,7 +147,7 @@ do
 		break
 	fi
 
-	check_user $USER 
+	check_user $USER
 
 	if [ $? -eq 1 ]
 	then
