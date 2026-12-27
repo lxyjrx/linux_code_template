@@ -4,7 +4,8 @@ LIB = ./lib
 
 # 编译器与参数
 CC = gcc
-CFLAGS = -Wall -I$(INCLUDE) 
+CFLAGS = -Wall -g
+CPPFLAGS = -I$(INCLUDE)
 LDFLAGS = -L$(LIB) -lfloat_sum -lint_sum
 
 # 目标与文件
@@ -19,16 +20,16 @@ $(TARGET):$(OBJS)
 #模式规则：编译 .c -> .o
 %.o:%.c
 	@echo "编译: $<"
-	$(CC) $< -o $@ -c $(CFLAGS) 
+	$(CC) -o $@ -c $< $(CPPFLAGS) $(CFLAGS)
 
 #清理
 .PHONY:clean
 clean:
-	$(RM) $(OBJS) $(TARGET)
+	$(RM) $(OBJS) $(TARGET) *.bin *.strip
 
 #目标或者依赖被修改，就执行命令
 all:$(TARGET)
-	@echo "nothing to do"
+	@echo "ls -l"
 	
 
 
